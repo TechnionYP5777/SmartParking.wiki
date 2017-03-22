@@ -1,6 +1,6 @@
 Welcome to the SmartParking wiki!
 
 
-![](https://ibb.co/cVuCFa)
+![](http://i67.tinypic.com/nmzwpw.png)
 
 
