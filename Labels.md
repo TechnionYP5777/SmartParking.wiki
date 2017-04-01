@@ -10,7 +10,7 @@
 
 **GUI** - Issues with this label refers to the GUI of the project. 
 
-**Logic ** - Issues with this label refers to the backend of the project. 
+**Logic** - Issues with this label refers to the backend of the project. 
 
 **Map** - Issues with this label deals with the map and its functionality.
 
