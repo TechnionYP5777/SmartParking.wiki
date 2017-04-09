@@ -14,7 +14,7 @@ Up until recently, you could not get the native-style mobile UI elements by desi
 
 As an HTML5 framework, Ionic needs native wrapper in order to run as a native app on the device. We chose to use Cordova, as the Ionic creators recommend it, and it got good reviews by other designers on the web. 
 
-Shortly about Cordova
+**Shortly about Cordova**
 
 Apache Cordova is a framework for developing mobile applications using CSS3 and HTML5 for rendering, and JavaScript for the logic part - instead of platform-specific APIs. By wrapping CSS, HTML or JavaScript around the platform code, it enables extending their features to create a hybrid application with more possibilities than a native code based application. The hybrid app can run on more than one operating system, and therefore is developed much faster and with fewer bugs than when creating an app for each OS separately. 
 
