@@ -26,4 +26,6 @@ In addition, Yael Amitay created a great manual for installing and starting to w
 In the end of the issue there are some FAQs that might help in case of faults.
 
 Also, for those who prefer their studying more visual, I've found a very intuitive youtube tutorial for getting started with Ionic: https://www.youtube.com/watch?v=0jamhGf-8ww&list=PLYxzS__5yYQljbuGjaeugpqs9U07gS5P5
+
+I recommend editing the Ionic-y code using SublimeText. A link for download: https://www.sublimetext.com/ 
  
