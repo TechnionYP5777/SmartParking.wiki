@@ -14,14 +14,10 @@ This wiki will present the conding standards of SmartParking team. Each contribu
 3.	**Documentation:**  Each of the classes written in this project will have at least documentation in JavaDoc of who is the author and a brief, short summary about the class. For example :
 
 `/**`
-
  `* ClassName – a brief, short summary about the class`
  `* `
-
  `* @author zahimizrahi`
-
  `* @since 2017-04-18`
-
  `*/`
  
 4.	**Spartanizer** – In this project we will use and accept most of the tips of the Spartanizer Project (attach link), as long as we're still working on Eclipse IDE and Spartanizer is supported. We won't ignore tips, except the following: 
