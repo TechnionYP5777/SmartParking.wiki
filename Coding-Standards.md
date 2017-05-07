@@ -16,7 +16,7 @@ This wiki will present the conding standards of SmartParking team. Each contribu
 >  /**
 >  * ClassName - Class Purpose short summary
 >  * 
->  * @author Lior Ben Ami
+>  * @author zahimizrahi
 >  * @since 2017-03-26
 >  **/
  
