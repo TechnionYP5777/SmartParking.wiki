@@ -7,7 +7,7 @@ This guide provides the essential information you can use to play with SmartPark
 
 * **Login** - In this page, you can login to the system. If you're not a member of the project, you can't use our system. It also saves cookies of your input from the last login. 
 
-* **Map**  
+* **Map**  - In this page for now you can see the map of technion. when you add the 'x' on the left side, yo can choose source and destination and it will show you the path with written navigation from the source to the destination. you can also record your route so you can save your path for later. 
 
 
 
