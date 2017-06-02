@@ -14,7 +14,7 @@ Installation instructions:
 
 6. Run "ionic serve"
 
-7. Go to "http://localhost:8100/" in your internet browser.
+7. Go to "http://localhost:8100/" in your web browser.
 
 
 
