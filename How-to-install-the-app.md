@@ -8,7 +8,7 @@ Installation instructions:
 
 3. Install ionic (see Ionic Wiki page)
 
-4. Run src/Application.java
+4. Run src/Application.java on Eclipse
 
 5. Go to SmartParking/client
 
