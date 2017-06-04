@@ -12,9 +12,11 @@ Installation instructions:
 
 5. Go to SmartParking/client
 
-6. Run "ionic serve"
+6. run npm install 
 
-7. Go to "http://localhost:8100/" in your web browser.
+7. Run "ionic serve"
+
+8. Go to "http://localhost:8100/" in your web browser.
 
 
 
