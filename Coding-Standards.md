@@ -11,7 +11,7 @@ This wiki will present the conding standards of SmartParking team. Each contribu
 
 ## Standards
 1.	**Bugs:** all bugs will be set as high priority. 
-2.	**Errors & Warnings :** no errors or warnings are to be entered in code within the repository. Errors or warnings that cannot be avoided should be suppressed with the a thorough explanation and an issue in git. 
+2.	**Errors & Warnings :** no critical errors or warnings are to be entered in code within the repository. Errors or warnings that cannot be avoided should be suppressed with the a thorough explanation and an issue in git. 
 3.	**Documentation:**  Each of the classes written in this project will have at least documentation in JavaDoc of who is the author and a brief, short summary about the class. For example :
 
 >  /**
