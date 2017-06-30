@@ -1,5 +1,10 @@
-# Installation instructions:
+Requirements: 
+* Git bash - for Windows user. download it from here: https://git-scm.com/downloads
+* SDK Java 1.8. download it from here: http://www.oracle.com/technetwork/java/javase/downloads/jdk8-downloads-2133151.html
+* Maven - download it from here: https://maven.apache.org/install.html
 
+
+# Installation instructions:
 
 ### for Browser User: 
 
