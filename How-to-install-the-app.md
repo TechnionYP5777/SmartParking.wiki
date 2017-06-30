@@ -10,7 +10,7 @@ Requirements:
 
 1. Git clone the project repository:
 
-`git clone https://github.com/TechnionYP5777/SmartParking.git`
+     `git clone https://github.com/TechnionYP5777/SmartParking.git`
 
 2. Go to SmartParking directory
 
