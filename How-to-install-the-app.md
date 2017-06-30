@@ -31,6 +31,7 @@ Requirements:
 `sudo npm install` (for linux users) / `npm install` (for windows users)
 
 8. You're almost done! run in SmartParking/client:
+
 `echo "" > identity.js` and then `npm run idme`
 
 9. Run the project:
