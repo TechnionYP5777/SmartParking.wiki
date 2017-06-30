@@ -5,7 +5,7 @@ This wiki will present the conding standards of SmartParking team. Each contribu
  Java, JS, HTML5, CSS
 
 ## Environment
- Windows (preferably), JDK 8
+ Windows (preferably, but not necessary), JDK 8
  IDE:  Eclipse neon.2 & SublimeText
  Maven 
 
