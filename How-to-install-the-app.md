@@ -1,7 +1,7 @@
 # Installation instructions:
 
 
-**for Browser User: **
+### for Browser User: 
 
 1. Git clone the project repository
 
