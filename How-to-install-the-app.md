@@ -31,7 +31,7 @@ Requirements:
 `sudo npm install` (for linux users) / `npm install` (for windows users)
 
 8. You're almost done! run in SmartParking/client:
-`npm run idme`
+`echo "" > identity.js` and then `npm run idme`
 
 9. Run the project:
  go to Smart/client and run `ionic serve` 
