@@ -7,6 +7,7 @@ This wiki will present the conding standards of SmartParking team. Each contribu
 ## Environment
  Windows (preferably), JDK 8
  IDE:  Eclipse neon.2 & SublimeText
+ Maven 
 
 ## Standards
 1.	**Bugs:** all bugs will be set as high priority. 
