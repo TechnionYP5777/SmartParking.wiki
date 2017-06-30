@@ -21,7 +21,7 @@ This wiki will present the conding standards of SmartParking team. Each contribu
 >  * @since 2017-03-26
 >  **/
  
-4.	**Spartanizer** – In this project we will use and accept most of the tips of the Spartanizer Project (attach link), as long as we're still working on Eclipse IDE and Spartanizer is supported. We won't ignore tips, except the following: 
+4.	**Spartanizer** – In this project we will use and accept most of the tips of the Spartanizer Project **only on  java files**,  as long as we're still working on Eclipse IDE and Spartanizer is supported. We won't ignore tips, except the following: 
 a.	Centification
 b.	Dollarization
 c.	Inlining
