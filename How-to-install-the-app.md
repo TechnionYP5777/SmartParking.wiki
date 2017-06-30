@@ -11,19 +11,26 @@
 
 3. Install [Node.js](https://nodejs.org/en/) (install version v6.11.10) 
 
-4. open command prompt/git bash, enter:
-   `"sudo npm install -g cordova"` (for linux users) / `"npm install -g cordova"` (for windows users)
+4. open command prompt/git bash, go to project directory and then enter:
+   `sudo npm install -g cordova` (for linux users) / `npm install -g cordova` (for windows users)
 
-4. Run src/Application.java on Eclipse
+5. to install Ionic, go to SmartParking/client and then simply run:
+  `sudo npm install -g ionic` (for linux users) / `npm install -g ionic` (for windows users)
 
-5. Go to SmartParking/client
+6. to install dependencies of the project, run in SmartParking/client: 
+`sudo npm install` (for linux users) / `npm install` (for windows users)
 
-6. run npm install 
+7. You're almost done! run in SmartParking/client:
+`npm run idme`
 
-7. Run "ionic serve"
+7. Run the project:
+ go to Smart/client and run `ionic serve` 
+(if the browser doesn't start automatically, go to > http://localhost:8100/
 
-8. Go to "http://localhost:8100/" in your web browser.
 
 **for Android Users:**
+1. Download the apk file from the main folder of our git repository:  SmartParking.apk 
+2. install the apk file on your android device. 
+3. run
 
 
