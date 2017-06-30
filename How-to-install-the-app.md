@@ -28,7 +28,7 @@
 (if the browser doesn't start automatically, go to > http://localhost:8100/
 
 
-**for Android Users:**
+### for Android Users:
 1. Download the apk file from the main folder of our git repository:  SmartParking.apk 
 2. install the apk file on your android device. 
 3. run
