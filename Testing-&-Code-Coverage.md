@@ -10,4 +10,4 @@ For each commit we allow only if all the tests will pass, otherwise the commit g
 
 ## How do we check Code Coverage?
 * We use **Eclemma** for testing our code coverage.
-* As we discuss our code coverage percentage will be above **70%**.
+* As we discuss our code coverage percentage will be above **60%**.
