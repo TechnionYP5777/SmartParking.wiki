@@ -8,6 +8,8 @@
 
 **Database** - Issues with this label refers to our database. 
 
+**Final ** - Issues with this label refers to the "Final event" occured in 2/7-3/7
+
 **GUI** - Issues with this label refers to the GUI of the project. 
 
 **Logic** - Issues with this label refers to the backend of the project. 
