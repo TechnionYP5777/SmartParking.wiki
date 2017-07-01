@@ -47,4 +47,5 @@ Requirements:
 2. install the apk file on your android device. 
 3. run
 
+Disclaimer: on some MAC computers we tried to run our project, there was a problem with Ionic. our suggestion in this case is download XCode and then run the command `xcode-select --install`
 
