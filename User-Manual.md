@@ -16,11 +16,14 @@ This guide provides the essential information you can use to play with **SmartPa
   * Navigation button 🚗, which will lead you to the Navigation page (description ahead...)
   * Last searches button, after you logged in our system and press this button you will see your latest searches for navigation route from a source to the destination which you drove in a least use order, this will allow you to skip the navigate form and will directly found a navigation route for them again 😄.
 
-* **About** - This page provides general information about the project (its functionality and its founders).
+### About
+This page provides general information about the project (its functionality and its founders).
 
- * **Register** - In this page, you can register to the system. It also verifies that your input makes sense. Your input is saved within the database of the project and you can use it in order to log in.
+### Register
+In this page, you can register to the system. It also verifies that your input makes sense. Your input is saved within the database of the project and you can use it in order to log in.
 
-* **Login** - In this page, you can login to the system. If you're not a member of the project, you can't use our system. It also saves cookies of your input from the last login. 
+### Login
+In this page, you can login to the system. If you're not a member of the project, you can't use our system. It also saves cookies of your input from the last login. 
 
 
 
