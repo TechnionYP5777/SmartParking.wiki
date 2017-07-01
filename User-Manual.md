@@ -45,3 +45,16 @@ In this page, you can register to the system. It also verifies that your input m
 
 ### Logout Page
 This page will only be able to show after you are logged In 😮, you can see a button which will log you out of the system, 👋👋.
+
+### My Details Page
+
+![image](https://user-images.githubusercontent.com/23057199/27765349-5b0af712-5eb7-11e7-970a-0aa48aadcc93.png)
+
+In this page, you can view your details. That includes your username, car number, phone number, email, sticker color and last parking spot by its area.
+
+### My Details Edit Page
+
+![image](https://user-images.githubusercontent.com/23057199/27765336-2fc31576-5eb7-11e7-9e58-d9e6f5d2f2bd.png)
+
+
+Here you can edit your details in case they were changed.
