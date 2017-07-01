@@ -1,5 +1,5 @@
 ## Hello world 🌍
-This wiki page is for you, our beloved users ❤️, so you could understand a bit more about the **SmartParking project** 🎊🎊🎊
+This wiki page is for you, our beloved users ❤️, so you can understand a bit more about the **SmartParking project** 🎊🎊🎊
 
 In this page you can see how to work with our app, but first make sure you installed the app correctly according to our [How to install the app](https://github.com/TechnionYP5777/SmartParking/wiki/How-to-install-the-app) wiki.
 
