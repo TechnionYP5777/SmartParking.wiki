@@ -38,6 +38,9 @@ This page provides general information about the project (its functionality and 
 In this page, you can login to the system. If you're not a member of the project, you can't use our system. 
 
 ### Register Page
+
+![image](https://user-images.githubusercontent.com/23057199/27765225-c6ea3dc4-5eb4-11e7-9d0c-80ca75e07830.png)
+
 In this page, you can register to the system. It also verifies that your input makes sense. Your input is saved within the database of the project and you can use it in order to log in.
 
 ### Logout Page
