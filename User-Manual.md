@@ -19,10 +19,22 @@ This guide provides the essential information you can use to play with **SmartPa
   * Navigation button 🚗, which will lead you to the Navigation page (description ahead...)
   * Last searches button, after you logged in our system and press this button you will see your latest searches for navigation route from a source to the destination which you drove in a least use order, this will allow you to skip the navigate form and will directly found a navigation route for them again 😄.
 
+### Navigation Page
+
+![image](https://user-images.githubusercontent.com/23057199/27765060-05b8a076-5eb1-11e7-8820-d89d67ea348c.png)
+
+
+
 ### About Page 📖
+
+![image](https://user-images.githubusercontent.com/23057199/27765071-46c09a06-5eb1-11e7-93cb-58e6d8310fd8.png)
+
 This page provides general information about the project (its functionality and its founders).
 
 ### Login Page
+
+![image](https://user-images.githubusercontent.com/23057199/27765164-4b58e8f0-5eb3-11e7-91a4-85ee866e81e9.png)
+
 In this page, you can login to the system. If you're not a member of the project, you can't use our system. 
 
 ### Register Page
