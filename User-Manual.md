@@ -8,6 +8,9 @@ In this page you can see how to work with our app, but first make sure you insta
 This guide provides the essential information you can use to play with **SmartParking**. It describes in detail you can do in our application. You can reach to all the pages from the side menu: 
 
 ### Map Page
+
+![untitled](https://user-images.githubusercontent.com/23057199/27765022-6517866e-5eb0-11e7-8ace-e5d2a613ffc6.png)
+
   This is the first page you are going to see, in this page you can see:
   * A map 🗺 of **Technion, Israel Institute of Technology**, with your current location, and when you are navigating you would see a walking path marked with **red lines** & driving path will be marked with **blue line**.
   * A direction panel, which will include you navigation direction to your destination, the top ⬆️ will include the driving, while the bottom ⬇️ will include the walking route directions.
@@ -16,17 +19,14 @@ This guide provides the essential information you can use to play with **SmartPa
   * Navigation button 🚗, which will lead you to the Navigation page (description ahead...)
   * Last searches button, after you logged in our system and press this button you will see your latest searches for navigation route from a source to the destination which you drove in a least use order, this will allow you to skip the navigate form and will directly found a navigation route for them again 😄.
 
-### About
+### About Page 📖
 This page provides general information about the project (its functionality and its founders).
 
-### Register
+### Login Page
+In this page, you can login to the system. If you're not a member of the project, you can't use our system. 
+
+### Register Page
 In this page, you can register to the system. It also verifies that your input makes sense. Your input is saved within the database of the project and you can use it in order to log in.
 
-### Login
-In this page, you can login to the system. If you're not a member of the project, you can't use our system. It also saves cookies of your input from the last login. 
-
-
-
-
- 
- 
+### Logout Page
+This page will only be able to show after you are logged In 😮, you can see a button which will log you out of the system, 👋👋.
