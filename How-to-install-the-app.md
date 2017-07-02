@@ -27,8 +27,7 @@ Requirements:
 
   `sudo npm install -g ionic@2.2.3` (for linux users) / `npm install -g ionic@2.2.3` (for windows users)
 
-7. run this commend 
-  **only Developers** `sudo npm install ionic-angular@latest --save` (for linux users) / `npm install ionic-angular@latest --save` (for windows users)
+7.  **only Developers** run this commend `sudo npm install ionic-angular@latest --save` (for linux users) / `npm install ionic-angular@latest --save` (for windows users)
 
 8. to install dependencies of the project, run in SmartParking/client: 
 `sudo npm install` (for linux users) / `npm install` (for windows users)
