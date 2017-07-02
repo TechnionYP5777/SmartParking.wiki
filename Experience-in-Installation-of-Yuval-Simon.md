@@ -1,0 +1,2 @@
+I followed the _How to install the app_ wiki, working on Windows.
+Steps 1-8 were successful (and there are installation instructions for Windows as well) yet step 9 fails on WIndows because it runs bash script.
