@@ -6,8 +6,8 @@
 
 Requirements: 
 * Git bash - for Windows user. download it from here: https://git-scm.com/downloads
-* JDK Java 1.8. download it from here: http://www.oracle.com/technetwork/java/javase/downloads/jdk8-downloads-2133151.html
-* Maven - download it from here: https://maven.apache.org/install.html or https://www.mkyong.com/maven/how-to-install-maven-in-windows/
+* **only Developers** JDK Java 1.8. download it from here: http://www.oracle.com/technetwork/java/javase/downloads/jdk8-downloads-2133151.html
+* **only Developers** Maven - download it from here: https://maven.apache.org/install.html or https://www.mkyong.com/maven/how-to-install-maven-in-windows/
 
 1. Git clone the project repository:
 
@@ -28,7 +28,7 @@ Requirements:
   `sudo npm install -g ionic@2.2.3` (for linux users) / `npm install -g ionic@2.2.3` (for windows users)
 
 7. run this commend 
-  `sudo npm install ionic-angular@latest --save` (for linux users) / `npm install ionic-angular@latest --save` (for windows users)
+  **only Developers** `sudo npm install ionic-angular@latest --save` (for linux users) / `npm install ionic-angular@latest --save` (for windows users)
 
 8. to install dependencies of the project, run in SmartParking/client: 
 `sudo npm install` (for linux users) / `npm install` (for windows users)
