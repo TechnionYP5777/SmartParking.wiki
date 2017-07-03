@@ -51,3 +51,7 @@ At first navigation from current location didn't work.
 I got support for this problem to restart the app, after the restart it worked.
 
 I tried the sumulation because I didn't want to start navigating in the Technion( :) ).
+
+I got an explanation how to use the simulation on the mobile, It didn't work perfectly but I kind of got the experience.
+
+I don't understand when the parking should appear yet.
