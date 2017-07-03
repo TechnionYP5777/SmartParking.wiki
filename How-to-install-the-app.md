@@ -15,7 +15,7 @@ Requirements:
 
 2. Go to SmartParking directory
 
-3. run "mvn install" to install the necessary packages to run the project
+3. **only Developers** run "mvn install" to install the necessary packages to run the project
 
 4. Install [Node.js](https://nodejs.org/en/) (install version v6.11.10) 
 
