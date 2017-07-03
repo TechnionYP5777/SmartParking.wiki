@@ -6,7 +6,7 @@ Spec: Xiaomi Redmi note 4
 - after the application is opened successfully, minimizing the application and resuming it results in more errors. for example:
 > Application Error: the connection to the server was unsuccessful. (file:///android_assert/www/index.html)`
 
-## Browser app installation and usage (day 1)
+## Browser app installation and usage
 OS: OpenSUSE-Leap-42.2, Linux
 ### Day 1
 - I followed the installation process in the wiki, but stage (7) only results in errors. It may be a distribution issue, so for day 2 I'll try to install it with Ubuntu.
