@@ -55,3 +55,5 @@ I tried the sumulation because I didn't want to start navigating in the Technion
 I got an explanation how to use the simulation on the mobile, It didn't work perfectly but I kind of got the experience.
 
 I don't understand when the parking should appear yet.
+
+To sum up, very nice application, easy installation in app and some struggle in web.
