@@ -26,3 +26,17 @@ _Add image here_
 
 *  Probably a bug, When I open the app again after a few minutes it was on sleep I get a black screen that doesn't change even after a minute.
 _I didn't add pic because it is just a black screen_
+
+# Day II
+They changed the apk so I'll start again:
+## App Version Installation
+![Imgur](http://i.imgur.com/6Ju8ZBu.png)
+
+They still didn't change the name from demo.
+
+Starting for the first time:
+![Imgur](http://i.imgur.com/CH1dYR4.png)
+
+Some alert appeared after pressing the button the app shut.
+
+
