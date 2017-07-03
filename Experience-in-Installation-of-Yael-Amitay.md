@@ -2,6 +2,8 @@ Experience in Installation
 
 Day 1:
 
+I used android Nexus4.
+
 - I installed the apk on the andorid(had to learn how to do it cause I don't usually use android)
 
 - the application didn't open up at first, I had to close and re-open the application twice in order for this to work
@@ -11,6 +13,8 @@ Day 1:
 - I could not signup I don't why. I open an issue about it.
 
 Day 2:
+
+I used Win10.
 
 - I could not download the new apk so I tried to use the application in the computer.
 
