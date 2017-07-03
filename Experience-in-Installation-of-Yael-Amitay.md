@@ -1,6 +1,6 @@
-Experience in Installation
+## Experience in Installation
 
-Day 1:
+### Day 1:
 
 I used android Nexus4.
 
@@ -12,7 +12,7 @@ I used android Nexus4.
 
 - I could not signup I don't why. I open an issue about it.
 
-Day 2:
+### Day 2:
 
 I used Win10.
 
