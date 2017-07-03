@@ -39,4 +39,10 @@ Starting for the first time:
 
 Some alert appeared after pressing the button the app shut.
 
+They created accounts for the testers(Great improvement).
+I used my account, the login was successful.
 
+Went to map from the welcome screen.
+![Imgur](http://i.imgur.com/IvOpE6D.png)
+Tried to navigate from Aeronautics faculty to computer science faculty.
+Acttually pretty cool and helpful.
