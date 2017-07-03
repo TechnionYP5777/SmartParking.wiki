@@ -1,10 +1,28 @@
-At first I tried installing the web version. It had may requirements and after an hour I only got to step 5, my computer is pretty weak and slow so It might to be the problem.
- 
-After an hour I've decided to move to the mobile version and try it.
+# Day I
+## Web Version installation
+### Running on: Ubuntu 16.04 VM.
 
-At first I had an application error but after trying to install again It worked fine.
+* At first I tried installing the web version. It had many requirements and after an hour I only got to step 5(Installing node.js, which could have been clearer in the guide, since we only got a link to the download but not how to install it on the system).
+My computer is pretty weak and slow(VM with limited resources), so It might to be the cause of the problem in this step.
 
-I didn't really like that the first thing I see is not the login/register screen but it might be a matter of personal taste.
-The walking instructions are pretty small and it was hard to see them, maybe you can present them in a more comfortable way.
+*After an hour I've decided to move to the mobile version and try it (Also the space on my computer started to finish), to give a more serious review of the app usage and not only the installation process.
 
-When I open the app again I get a black screen that doesn't change even after a minute.
+## App version installation
+### Running on: Nexus 5X.
+
+*  The first thing I noticed is that they provided an apk. Since I have an history of android usage I knew what to do. But it might have been nice if they provided a guide how to install an apk for the less experienced users. Just a nice to have, I didn't acttually had problems with this step as I said.
+
+![Imgur](http://i.imgur.com/bOJFHLy.png)
+Note: The application is called demo on the mobile, I opened an issue regarding this.
+
+* At first I had an application error but after trying to install again It worked fine.
+![Imgur](http://i.imgur.com/xz9eWZH.png)
+
+* I didn't really like that the first thing I see after the installation is not the login/register but when I try to use the app then I gen an alert that I should login first. It might be a matter of personal taste, but I think the user experience could be made better.
+_Add image here_
+
+* The walking instructions are pretty small and it was hard to see them, maybe you can present them in a more comfortable way.
+_Add image here_
+
+*  Probably a bug, When I open the app again after a few minutes it was on sleep I get a black screen that doesn't change even after a minute.
+_I didn't add pic because it is just a black screen_
