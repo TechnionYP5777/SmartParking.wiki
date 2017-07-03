@@ -20,6 +20,6 @@ I used Win10.
 
 - In the Installation instructions in stage 9 I needed to do: `echo "" > src/identity.js` instead of `echo "" > identity.js`
 
--After that the installation was fine 
+- After that the installation was fine 
 
 - today I was able to sign up but I had some other bug( I open an issues about those)
