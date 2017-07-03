@@ -46,3 +46,8 @@ Went to map from the welcome screen.
 ![Imgur](http://i.imgur.com/IvOpE6D.png)
 Tried to navigate from Aeronautics faculty to computer science faculty.
 Acttually pretty cool and helpful.
+
+At first navigation from current location didn't work. 
+I got support for this problem to restart the app, after the restart it worked.
+
+I tried the sumulation because I didn't want to start navigating in the Technion( :) ).
